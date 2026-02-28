@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu OpenAPI Search"
+  short_description: "Verify Feishu Open Platform doc search and extract results"
+  default_prompt: "Use $feishu-openapi-search to test search on open.feishu.cn docs and return top relevant API results."
